@@ -1,0 +1,243 @@
+{
+ "version": 1,
+ "source": "xtool-F2-UV/WalletBox - Orders.xs",
+ "sourceSha": "88eb2f7448f2dc49888ddd1fb3623efe7f2617ea7b5170cd6151dc6435baae24",
+ "machine": "F2 Ultra UV",
+ "product": "Men's Wallet Gift Box",
+ "fields": [
+  {
+   "label": "name",
+   "type": "text",
+   "canvas": "{panel}1"
+  },
+  {
+   "label": "message-on-box",
+   "type": "text",
+   "canvas": "{panel}1"
+  },
+  {
+   "label": "photo",
+   "type": "photo",
+   "canvas": "{panel}1"
+  }
+ ],
+ "mapping": {
+  "name": "Name to be personalised on all the products (wallet, keychain, bracelet & wooden box)",
+  "message-on-box": "Message on wooden box",
+  "photo": "Wooden box photo/logo"
+ },
+ "config": {
+  "canvases": {
+   "8fad1556-5b7a-4b6c-99bb-d0e505200cc7": {
+    "name": "walletbox orders",
+    "elements": {
+     "50995a9d-5fc2-4c48-a927-289e90095b60": {
+      "role": "fixed",
+      "name": "",
+      "box": "own",
+      "fit": "shrink",
+      "align": "center",
+      "valign": "center",
+      "imageMode": "fit",
+      "frame": null,
+      "maxPt": "",
+      "maxChars": "",
+      "maxW": "",
+      "maxH": "",
+      "limitsOpen": false,
+      "keepSpacing": false,
+      "crop": "none",
+      "cropAdjust": true
+     },
+     "fd12541b-672a-465a-adec-6c3996a402d4": {
+      "role": "fixed",
+      "name": "",
+      "box": "own",
+      "fit": "shrink",
+      "align": "center",
+      "valign": "center",
+      "imageMode": "fit",
+      "frame": null,
+      "maxPt": "",
+      "maxChars": "",
+      "maxW": "",
+      "maxH": "",
+      "limitsOpen": false,
+      "keepSpacing": false,
+      "crop": "none",
+      "cropAdjust": true
+     },
+     "54e08b87-b9fb-47b1-a3c8-a61f36f981b4": {
+      "role": "editable",
+      "name": "name",
+      "box": "own",
+      "fit": "shrink",
+      "align": "center",
+      "valign": "center",
+      "imageMode": "fit",
+      "frame": null,
+      "maxPt": "",
+      "maxChars": "",
+      "maxW": "",
+      "maxH": "",
+      "limitsOpen": false,
+      "keepSpacing": false,
+      "crop": "none",
+      "cropAdjust": true
+     },
+     "1b6488f1-f84d-4190-b96c-4c85abf91238": {
+      "role": "editable",
+      "name": "message-on-box",
+      "box": "own",
+      "fit": "fit",
+      "align": "center",
+      "valign": "center",
+      "imageMode": "fit",
+      "frame": null,
+      "maxPt": "",
+      "maxChars": "",
+      "maxW": "",
+      "maxH": "",
+      "limitsOpen": true,
+      "keepSpacing": false,
+      "crop": "none",
+      "cropAdjust": true
+     },
+     "e3411f7e-c6e1-4f13-8097-1929925d1209": {
+      "role": "editable",
+      "name": "photo",
+      "box": "own",
+      "fit": "height",
+      "align": "center",
+      "valign": "center",
+      "imageMode": "fit",
+      "frame": null,
+      "maxPt": "",
+      "maxChars": "",
+      "maxW": "",
+      "maxH": "",
+      "limitsOpen": false,
+      "keepSpacing": true,
+      "crop": "none",
+      "cropAdjust": true
+     }
+    },
+    "switches": [],
+    "openGroups": {},
+    "artOpen": true,
+    "stacks": [
+     {
+      "dir": "v",
+      "members": [
+       "e3411f7e-c6e1-4f13-8097-1929925d1209",
+       "fd12541b-672a-465a-adec-6c3996a402d4",
+       "54e08b87-b9fb-47b1-a3c8-a61f36f981b4",
+       "1b6488f1-f84d-4190-b96c-4c85abf91238"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "state": {
+  "8fad1556-5b7a-4b6c-99bb-d0e505200cc7": {
+   "name": "walletbox orders",
+   "elements": {
+    "50995a9d-5fc2-4c48-a927-289e90095b60": {
+     "role": "fixed",
+     "name": "",
+     "box": "own",
+     "fit": "shrink",
+     "align": "center",
+     "valign": "center",
+     "imageMode": "fit",
+     "frame": null,
+     "maxPt": "",
+     "maxChars": "",
+     "maxW": "",
+     "maxH": "",
+     "limitsOpen": false,
+     "keepSpacing": false,
+     "crop": "none",
+     "cropAdjust": true
+    },
+    "fd12541b-672a-465a-adec-6c3996a402d4": {
+     "role": "fixed",
+     "name": "",
+     "box": "own",
+     "fit": "shrink",
+     "align": "center",
+     "valign": "center",
+     "imageMode": "fit",
+     "frame": null,
+     "maxPt": "",
+     "maxChars": "",
+     "maxW": "",
+     "maxH": "",
+     "limitsOpen": false,
+     "keepSpacing": false,
+     "crop": "none",
+     "cropAdjust": true
+    },
+    "54e08b87-b9fb-47b1-a3c8-a61f36f981b4": {
+     "role": "editable",
+     "name": "name",
+     "box": "own",
+     "fit": "shrink",
+     "align": "center",
+     "valign": "center",
+     "imageMode": "fit",
+     "frame": null,
+     "maxPt": "",
+     "maxChars": "",
+     "maxW": "",
+     "maxH": "",
+     "limitsOpen": false,
+     "keepSpacing": false,
+     "crop": "none",
+     "cropAdjust": true
+    },
+    "1b6488f1-f84d-4190-b96c-4c85abf91238": {
+     "role": "editable",
+     "name": "message-on-box",
+     "box": "own",
+     "fit": "fit",
+     "align": "center",
+     "valign": "center",
+     "imageMode": "fit",
+     "frame": null,
+     "maxPt": "",
+     "maxChars": "",
+     "maxW": "",
+     "maxH": "",
+     "limitsOpen": true,
+     "keepSpacing": false,
+     "crop": "none",
+     "cropAdjust": true
+    },
+    "e3411f7e-c6e1-4f13-8097-1929925d1209": {
+     "role": "editable",
+     "name": "photo",
+     "box": "own",
+     "fit": "height",
+     "align": "center",
+     "valign": "center",
+     "imageMode": "fit",
+     "frame": null,
+     "maxPt": "",
+     "maxChars": "",
+     "maxW": "",
+     "maxH": "",
+     "limitsOpen": false,
+     "keepSpacing": true,
+     "crop": "none",
+     "cropAdjust": true
+    }
+   },
+   "switches": [],
+   "openGroups": {},
+   "artOpen": true
+  }
+ },
+ "savedAt": "2026-12-06T14:38:11+00:00"
+}

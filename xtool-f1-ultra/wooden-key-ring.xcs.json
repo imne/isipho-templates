@@ -1,0 +1,30 @@
+{
+ "version": 1,
+ "source": "xtool-f1-ultra/wooden-key-ring.xcs",
+ "sourceSha": "53354b9ef2967b2bae88b4ae152d25223271a005b54fc4e4707834ff88e81f6e",
+ "machine": "F1 Ultra",
+ "product": "",
+ "fields": [
+  {
+   "label": "Name to be personalized on the product?",
+   "type": "text",
+   "canvas": "front"
+  }
+ ],
+ "mapping": {},
+ "config": {
+  "canvases": {
+   "2d801c52-242b-41a8-9c6c-cb266bcb7af6": {
+    "elements": {
+     "a546a23b-a470-4153-9020-348c3d6a8a2d": {
+      "shrinkBy": 2,
+      "role": "editable",
+      "name": "Name to be personalized on the product?"
+     }
+    }
+   }
+  }
+ },
+ "state": {},
+ "savedAt": "2026-12-08T07:36:08+00:00"
+}

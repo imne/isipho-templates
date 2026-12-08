@@ -142,7 +142,7 @@
       "keepSpacing": false,
       "crop": "none",
       "cropAdjust": true,
-      "shrinkBy": "2"
+      "shrinkBy": 3
      },
      "b66ea861-0657-42e3-85d6-ebbfcb3dd1c2": {
       "role": "fixed",
@@ -3821,5 +3821,5 @@
    "artOpen": true
   }
  },
- "savedAt": "2026-12-08T00:31:34+00:00"
+ "savedAt": "2026-12-08T00:36:09+00:00"
 }

@@ -6,6 +6,11 @@
  "product": "",
  "fields": [
   {
+   "label": "diary back message",
+   "type": "text",
+   "canvas": "Diary - Back"
+  },
+  {
    "label": "Name to be personalised on the diary",
    "type": "text",
    "canvas": "Dairy - Front"
@@ -22,9 +27,18 @@
       "name": "Name to be personalised on the diary"
      }
     }
+   },
+   "6484e849-a0ef-4d2f-a455-1e82c30b6050": {
+    "elements": {
+     "6010d748-0325-4660-aa1d-84fd2b1c088a": {
+      "shrinkBy": 2,
+      "role": "editable",
+      "name": "diary back message"
+     }
+    }
    }
   }
  },
  "state": {},
- "savedAt": "2026-12-08T09:33:45+00:00"
+ "savedAt": "2026-12-08T09:34:10+00:00"
 }

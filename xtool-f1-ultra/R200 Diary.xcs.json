@@ -1,0 +1,30 @@
+{
+ "version": 1,
+ "source": "xtool-f1-ultra/R200 Diary.xcs",
+ "sourceSha": "0daa2c9ded0c099ef3244b8c65ea95fd9f048b475fbe20f334149fe11f58b039",
+ "machine": "F1 Ultra",
+ "product": "",
+ "fields": [
+  {
+   "label": "Name to be personalised on the diary",
+   "type": "text",
+   "canvas": "Dairy - Front"
+  }
+ ],
+ "mapping": {},
+ "config": {
+  "canvases": {
+   "d97f8f14-735b-4c58-9d88-e2b69b1d6195": {
+    "elements": {
+     "fa0a8bf6-231c-40d1-834b-3da6ca472da4": {
+      "shrinkBy": 2,
+      "role": "editable",
+      "name": "Name to be personalised on the diary"
+     }
+    }
+   }
+  }
+ },
+ "state": {},
+ "savedAt": "2026-12-08T09:33:37+00:00"
+}

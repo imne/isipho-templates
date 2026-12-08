@@ -1,0 +1,33 @@
+{
+ "version": 1,
+ "id": "15057843683693",
+ "title": "Ladies Watch",
+ "variants": [],
+ "notLasered": [],
+ "optional": [
+  "Message to be added on watch box"
+ ],
+ "parts": [
+  {
+   "id": "ladies-front",
+   "name": "Ladies - Front",
+   "all": {
+    "kind": "xtool",
+    "ways": [
+     {
+      "path": "xtool-F2-UV/Watch.xcs",
+      "canvas": "2c89002b-034a-4953-b0c9-9fc13b2aa2df",
+      "canvasTitle": "Ladies - Front",
+      "machine": "F2 Ultra UV",
+      "mapping": {
+       "Name to be personalised on the watch": "Name to be personalised on the watch"
+      }
+     }
+    ]
+   },
+   "except": []
+  }
+ ],
+ "savedBy": "Senzo Malinga",
+ "savedAt": "2026-12-08T09:35:51+00:00"
+}

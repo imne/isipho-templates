@@ -53,6 +53,15 @@
       "mapping": {
        "diary back message": "diary back message?"
       }
+     },
+     {
+      "path": "xtool-F2-UV/R200 Diary.xcs",
+      "canvas": "6484e849-a0ef-4d2f-a455-1e82c30b6050",
+      "canvasTitle": "Diary - Back",
+      "machine": "F2 Ultra UV",
+      "mapping": {
+       "diary back message": "diary back message?"
+      }
      }
     ]
    },
@@ -60,5 +69,5 @@
   }
  ],
  "savedBy": "Senzo Malinga",
- "savedAt": "2026-12-08T09:34:05+00:00"
+ "savedAt": "2026-12-08T09:34:13+00:00"
 }

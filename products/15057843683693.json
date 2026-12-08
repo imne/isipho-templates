@@ -60,6 +60,15 @@
       "mapping": {
        "Message to be added on watch box": "Message to be added on watch box"
       }
+     },
+     {
+      "path": "xtool-f1-ultra/Watch.xcs",
+      "canvas": "b28513db-6c25-4b98-972c-ccd42db17298",
+      "canvasTitle": "Watch Box",
+      "machine": "F1 Ultra",
+      "mapping": {
+       "Message to be added on watch box": "Message to be added on watch box"
+      }
      }
     ]
    },
@@ -67,5 +76,5 @@
   }
  ],
  "savedBy": "Senzo Malinga",
- "savedAt": "2026-12-08T09:37:15+00:00"
+ "savedAt": "2026-12-08T09:37:32+00:00"
 }

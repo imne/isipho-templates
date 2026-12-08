@@ -6,6 +6,11 @@
  "product": "",
  "fields": [
   {
+   "label": "Name to be personalised on the watch",
+   "type": "text",
+   "canvas": "Watch Box"
+  },
+  {
    "label": "Message to be added on watch box",
    "type": "text",
    "canvas": "Watch Box"
@@ -48,11 +53,16 @@
       "shrinkBy": 2,
       "role": "editable",
       "name": "Message to be added on watch box"
+     },
+     "775860de-508b-43da-ae11-e5465b88e7a3": {
+      "shrinkBy": 2,
+      "role": "editable",
+      "name": "Name to be personalised on the watch"
      }
     }
    }
   }
  },
  "state": {},
- "savedAt": "2026-12-08T09:37:11+00:00"
+ "savedAt": "2026-12-08T09:38:16+00:00"
 }

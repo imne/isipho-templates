@@ -9,6 +9,11 @@
    "label": "Name to be personalised on the watch",
    "type": "text",
    "canvas": "Ladies - Front"
+  },
+  {
+   "label": "watch back message",
+   "type": "text",
+   "canvas": "Ladies - Back"
   }
  ],
  "mapping": {},
@@ -22,9 +27,18 @@
       "name": "Name to be personalised on the watch"
      }
     }
+   },
+   "564b86e3-fd26-4595-bf5c-37e806bb678e": {
+    "elements": {
+     "dc41c988-5cb7-4cfe-808d-05a236c5109a": {
+      "shrinkBy": 2,
+      "role": "editable",
+      "name": "watch back message"
+     }
+    }
    }
   }
  },
  "state": {},
- "savedAt": "2026-12-08T09:35:48+00:00"
+ "savedAt": "2026-12-08T09:36:26+00:00"
 }

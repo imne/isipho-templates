@@ -9,6 +9,11 @@
    "label": "Name to be personalized on the product",
    "type": "text",
    "canvas": "front"
+  },
+  {
+   "label": "Message to be added on the back",
+   "type": "text",
+   "canvas": "back"
   }
  ],
  "mapping": {},
@@ -22,9 +27,18 @@
       "name": "Name to be personalized on the product"
      }
     }
+   },
+   "02574547-3666-45bf-92f0-8e9db05e734b": {
+    "elements": {
+     "3d9af5f2-2057-4a15-aac2-d78d378c6681": {
+      "shrinkBy": 2,
+      "role": "editable",
+      "name": "Message to be added on the back"
+     }
+    }
    }
   }
  },
  "state": {},
- "savedAt": "2026-12-08T08:55:51+00:00"
+ "savedAt": "2026-12-08T08:56:07+00:00"
 }

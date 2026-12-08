@@ -6,6 +6,11 @@
  "product": "",
  "fields": [
   {
+   "label": "Message to be added on watch box",
+   "type": "text",
+   "canvas": "Watch Box"
+  },
+  {
    "label": "Name to be personalised on the watch",
    "type": "text",
    "canvas": "Ladies - Front"
@@ -36,9 +41,18 @@
       "name": "watch back message"
      }
     }
+   },
+   "b28513db-6c25-4b98-972c-ccd42db17298": {
+    "elements": {
+     "364bd6ca-26d0-4104-85e0-ed740432fb28": {
+      "shrinkBy": 2,
+      "role": "editable",
+      "name": "Message to be added on watch box"
+     }
+    }
    }
   }
  },
  "state": {},
- "savedAt": "2026-12-08T09:36:26+00:00"
+ "savedAt": "2026-12-08T09:37:11+00:00"
 }

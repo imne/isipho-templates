@@ -1,0 +1,30 @@
+{
+ "version": 1,
+ "source": "xtool-f1/watch.xcs",
+ "sourceSha": "82746fe6a5135071653c1386569b13fd4d4da68f4785aa651da3002be951e9ed",
+ "machine": "F1",
+ "product": "",
+ "fields": [
+  {
+   "label": "Message to be added on watch box",
+   "type": "text",
+   "canvas": "watch box"
+  }
+ ],
+ "mapping": {},
+ "config": {
+  "canvases": {
+   "37171468-52e5-4126-a04a-e9ec5d9631fb": {
+    "elements": {
+     "cdafa3ff-81db-47ba-83e2-9ad21ae789be": {
+      "shrinkBy": 2,
+      "role": "editable",
+      "name": "Message to be added on watch box"
+     }
+    }
+   }
+  }
+ },
+ "state": {},
+ "savedAt": "2026-12-08T09:37:49+00:00"
+}

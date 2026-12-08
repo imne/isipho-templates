@@ -78,7 +78,8 @@
       "canvasTitle": "watch box",
       "machine": "F1",
       "mapping": {
-       "Message to be added on watch box": "Message to be added on watch box"
+       "Message to be added on watch box": "Message to be added on watch box",
+       "Name to be personalised on the watch": "Name to be personalised on the watch"
       }
      }
     ]
@@ -87,5 +88,5 @@
   }
  ],
  "savedBy": "Senzo Malinga",
- "savedAt": "2026-12-08T09:38:43+00:00"
+ "savedAt": "2026-12-08T09:39:04+00:00"
 }

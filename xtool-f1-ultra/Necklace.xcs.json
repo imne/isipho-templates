@@ -11,6 +11,11 @@
    "canvas": "Silver +Gold - Front"
   },
   {
+   "label": "Would you like to add a photo or logo",
+   "type": "photo",
+   "canvas": "Silver +Gold - Front"
+  },
+  {
    "label": "Message to be added",
    "type": "text",
    "canvas": "Silver + Gold - Back"
@@ -25,6 +30,10 @@
       "shrinkBy": 2,
       "role": "editable",
       "name": "Name to be personalized on the product"
+     },
+     "f6e10562-2c44-4c8d-95a0-67114969616d": {
+      "role": "editable",
+      "name": "Would you like to add a photo or logo"
      }
     }
    },
@@ -40,5 +49,5 @@
   }
  },
  "state": {},
- "savedAt": "2026-12-08T09:26:14+00:00"
+ "savedAt": "2026-12-08T09:27:06+00:00"
 }

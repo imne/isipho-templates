@@ -1,0 +1,30 @@
+{
+ "version": 1,
+ "source": "xtool-F2-UV/Necklace.xcs",
+ "sourceSha": "c4e59f3cfa6449f4957fd05b508a42d95186694f2024523d0c43117fa3494b49",
+ "machine": "F2 Ultra UV",
+ "product": "",
+ "fields": [
+  {
+   "label": "Name to be personalized on the product",
+   "type": "text",
+   "canvas": "Silver +Gold - Front"
+  }
+ ],
+ "mapping": {},
+ "config": {
+  "canvases": {
+   "6c1e6574-231d-4e27-b5a0-c35baeb16c6e": {
+    "elements": {
+     "0923c45b-d98c-4e56-8c0a-72c8f645795d": {
+      "shrinkBy": 2,
+      "role": "editable",
+      "name": "Name to be personalized on the product"
+     }
+    }
+   }
+  }
+ },
+ "state": {},
+ "savedAt": "2026-12-08T09:25:50+00:00"
+}

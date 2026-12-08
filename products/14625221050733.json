@@ -38,8 +38,27 @@
     ]
    },
    "except": []
+  },
+  {
+   "id": "diary-back",
+   "name": "Diary - Back",
+   "all": {
+    "kind": "xtool",
+    "ways": [
+     {
+      "path": "xtool-f1-ultra/R200 Diary.xcs",
+      "canvas": "6484e849-a0ef-4d2f-a455-1e82c30b6050",
+      "canvasTitle": "Diary - Back",
+      "machine": "F1 Ultra",
+      "mapping": {
+       "diary back message": "diary back message?"
+      }
+     }
+    ]
+   },
+   "except": []
   }
  ],
  "savedBy": "Senzo Malinga",
- "savedAt": "2026-12-08T09:33:48+00:00"
+ "savedAt": "2026-12-08T09:34:05+00:00"
 }

@@ -58,7 +58,8 @@
       "canvasTitle": "Watch Box",
       "machine": "F2 Ultra UV",
       "mapping": {
-       "Message to be added on watch box": "Message to be added on watch box"
+       "Message to be added on watch box": "Message to be added on watch box",
+       "Name to be personalised on the watch": "Name to be personalised on the watch"
       }
      },
      {
@@ -85,5 +86,5 @@
   }
  ],
  "savedBy": "Senzo Malinga",
- "savedAt": "2026-12-08T09:37:52+00:00"
+ "savedAt": "2026-12-08T09:38:19+00:00"
 }

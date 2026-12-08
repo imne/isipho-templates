@@ -1,0 +1,36 @@
+{
+ "version": 1,
+ "id": "14625221050733",
+ "title": "A5 Diary",
+ "variants": [
+  "Black / A5",
+  "Blue / A5"
+ ],
+ "notLasered": [],
+ "optional": [
+  "diary back message?"
+ ],
+ "parts": [
+  {
+   "id": "dairy-front",
+   "name": "Dairy - Front",
+   "all": {
+    "kind": "xtool",
+    "ways": [
+     {
+      "path": "xtool-f1-ultra/R200 Diary.xcs",
+      "canvas": "d97f8f14-735b-4c58-9d88-e2b69b1d6195",
+      "canvasTitle": "Dairy - Front",
+      "machine": "F1 Ultra",
+      "mapping": {
+       "Name to be personalised on the diary": "Name to be personalised on the diary?"
+      }
+     }
+    ]
+   },
+   "except": []
+  }
+ ],
+ "savedBy": "Senzo Malinga",
+ "savedAt": "2026-12-08T09:33:40+00:00"
+}

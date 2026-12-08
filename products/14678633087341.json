@@ -27,6 +27,15 @@
       "mapping": {
        "Name to be personalized on the product": "Name to be personalized on the product?"
       }
+     },
+     {
+      "path": "xtool-F2-UV/Necklace.xcs",
+      "canvas": "6c1e6574-231d-4e27-b5a0-c35baeb16c6e",
+      "canvasTitle": "Silver +Gold - Front",
+      "machine": "F2 Ultra UV",
+      "mapping": {
+       "Name to be personalized on the product": "Name to be personalized on the product?"
+      }
      }
     ]
    },
@@ -34,5 +43,5 @@
   }
  ],
  "savedBy": "Senzo Malinga",
- "savedAt": "2026-12-08T09:25:42+00:00"
+ "savedAt": "2026-12-08T09:25:53+00:00"
 }

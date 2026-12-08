@@ -1,0 +1,38 @@
+{
+ "version": 1,
+ "id": "14678633087341",
+ "title": "Dog Tag Necklace",
+ "variants": [
+  "Silver",
+  "Gold",
+  "Black"
+ ],
+ "notLasered": [],
+ "optional": [
+  "Message to be added?",
+  "Would you like to add a photo or logo to the front?"
+ ],
+ "parts": [
+  {
+   "id": "silver-gold-front",
+   "name": "Silver +Gold - Front",
+   "all": {
+    "kind": "xtool",
+    "ways": [
+     {
+      "path": "xtool-f1-ultra/Necklace.xcs",
+      "canvas": "6c1e6574-231d-4e27-b5a0-c35baeb16c6e",
+      "canvasTitle": "Silver +Gold - Front",
+      "machine": "F1 Ultra",
+      "mapping": {
+       "Name to be personalized on the product": "Name to be personalized on the product?"
+      }
+     }
+    ]
+   },
+   "except": []
+  }
+ ],
+ "savedBy": "Senzo Malinga",
+ "savedAt": "2026-12-08T09:25:42+00:00"
+}

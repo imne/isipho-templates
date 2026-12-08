@@ -1,0 +1,30 @@
+{
+ "version": 1,
+ "source": "xtool-F2-UV/Watch.xcs",
+ "sourceSha": "3138184b0cf54d81dfbebc912757f16666ef874513ea56f420a02587ef9b22cb",
+ "machine": "F2 Ultra UV",
+ "product": "",
+ "fields": [
+  {
+   "label": "Name to be personalised on the watch",
+   "type": "text",
+   "canvas": "Ladies - Front"
+  }
+ ],
+ "mapping": {},
+ "config": {
+  "canvases": {
+   "2c89002b-034a-4953-b0c9-9fc13b2aa2df": {
+    "elements": {
+     "2fe88383-8de8-44e4-9fa4-6fee188fd449": {
+      "shrinkBy": 2,
+      "role": "editable",
+      "name": "Name to be personalised on the watch"
+     }
+    }
+   }
+  }
+ },
+ "state": {},
+ "savedAt": "2026-12-08T09:35:48+00:00"
+}

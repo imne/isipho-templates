@@ -9,6 +9,11 @@
    "label": "Name to be personalized on the product",
    "type": "text",
    "canvas": "Silver +Gold - Front"
+  },
+  {
+   "label": "Message to be added",
+   "type": "text",
+   "canvas": "Silver + Gold - Back"
   }
  ],
  "mapping": {},
@@ -22,9 +27,18 @@
       "name": "Name to be personalized on the product"
      }
     }
+   },
+   "8b543a99-f7d0-4533-a242-781124decb3f": {
+    "elements": {
+     "e2e01fc6-50b1-46b4-a371-644ae80d912f": {
+      "shrinkBy": 2,
+      "role": "editable",
+      "name": "Message to be added"
+     }
+    }
    }
   }
  },
  "state": {},
- "savedAt": "2026-12-08T09:25:39+00:00"
+ "savedAt": "2026-12-08T09:26:14+00:00"
 }

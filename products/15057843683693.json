@@ -69,6 +69,15 @@
       "mapping": {
        "Message to be added on watch box": "Message to be added on watch box"
       }
+     },
+     {
+      "path": "xtool-f1/watch.xcs",
+      "canvas": "37171468-52e5-4126-a04a-e9ec5d9631fb",
+      "canvasTitle": "watch box",
+      "machine": "F1",
+      "mapping": {
+       "Message to be added on watch box": "Message to be added on watch box"
+      }
      }
     ]
    },
@@ -76,5 +85,5 @@
   }
  ],
  "savedBy": "Senzo Malinga",
- "savedAt": "2026-12-08T09:37:32+00:00"
+ "savedAt": "2026-12-08T09:37:52+00:00"
 }

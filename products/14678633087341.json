@@ -35,7 +35,8 @@
       "canvasTitle": "Silver +Gold - Front",
       "machine": "F2 Ultra UV",
       "mapping": {
-       "Name to be personalized on the product": "Name to be personalized on the product?"
+       "Name to be personalized on the product": "Name to be personalized on the product?",
+       "Would you like to add a photo or logo": "Would you like to add a photo or logo to the front?"
       }
      }
     ]
@@ -72,5 +73,5 @@
   }
  ],
  "savedBy": "Senzo Malinga",
- "savedAt": "2026-12-08T09:27:09+00:00"
+ "savedAt": "2026-12-08T09:27:40+00:00"
 }

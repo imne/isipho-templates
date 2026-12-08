@@ -40,8 +40,27 @@
     ]
    },
    "except": []
+  },
+  {
+   "id": "silver-gold-back",
+   "name": "Silver + Gold - Back",
+   "all": {
+    "kind": "xtool",
+    "ways": [
+     {
+      "path": "xtool-f1-ultra/Necklace.xcs",
+      "canvas": "8b543a99-f7d0-4533-a242-781124decb3f",
+      "canvasTitle": "Silver + Gold - Back",
+      "machine": "F1 Ultra",
+      "mapping": {
+       "Message to be added": "Message to be added?"
+      }
+     }
+    ]
+   },
+   "except": []
   }
  ],
  "savedBy": "Senzo Malinga",
- "savedAt": "2026-12-08T09:25:53+00:00"
+ "savedAt": "2026-12-08T09:26:17+00:00"
 }

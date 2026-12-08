@@ -1,0 +1,33 @@
+{
+ "version": 1,
+ "id": "14626505687405",
+ "title": "Wooden Keyring",
+ "variants": [],
+ "notLasered": [],
+ "optional": [
+  "Message to be added on the back?"
+ ],
+ "parts": [
+  {
+   "id": "front",
+   "name": "front",
+   "all": {
+    "kind": "xtool",
+    "ways": [
+     {
+      "path": "xtool-f1-ultra/wooden-key-ring.xcs",
+      "canvas": "2d801c52-242b-41a8-9c6c-cb266bcb7af6",
+      "canvasTitle": "front",
+      "machine": "F1 Ultra",
+      "mapping": {
+       "Name to be personalized on the product?": "Name to be personalized on the product?"
+      }
+     }
+    ]
+   },
+   "except": []
+  }
+ ],
+ "savedBy": "Senzo Malinga",
+ "savedAt": "2026-12-08T07:36:11+00:00"
+}

@@ -6,7 +6,9 @@
   "Black / A5",
   "Blue / A5"
  ],
- "notLasered": [],
+ "notLasered": [
+  "Details verified"
+ ],
  "optional": [
   "diary back message?"
  ],
@@ -88,5 +90,5 @@
   }
  ],
  "savedBy": "Senzo Tshabalala",
- "savedAt": "2026-12-13T16:36:38+00:00"
+ "savedAt": "2026-12-13T16:37:42+00:00"
 }

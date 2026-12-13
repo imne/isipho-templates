@@ -1,0 +1,30 @@
+{
+ "version": 1,
+ "source": "xtool-f1-ultra/Pen - FINAL.xcs",
+ "sourceSha": "d996c141672c84b35e506e9c3108959ee67488c81c02505b34aac88f5378e0a1",
+ "machine": "F1 Ultra",
+ "product": "",
+ "fields": [
+  {
+   "label": "Name to be personalized on the product",
+   "type": "text",
+   "canvas": "Pen"
+  }
+ ],
+ "mapping": {},
+ "config": {
+  "canvases": {
+   "7d68cda8-8cee-4dc9-94ed-f046d1f3240b": {
+    "elements": {
+     "be7c566f-98b0-4f68-ab7f-89bce0b22292": {
+      "shrinkBy": 2,
+      "role": "editable",
+      "name": "Name to be personalized on the product"
+     }
+    }
+   }
+  }
+ },
+ "state": {},
+ "savedAt": "2026-12-13T16:45:20+00:00"
+}

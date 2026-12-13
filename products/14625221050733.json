@@ -6,9 +6,7 @@
   "Black / A5",
   "Blue / A5"
  ],
- "notLasered": [
-  "box photo/logo"
- ],
+ "notLasered": [],
  "optional": [
   "diary back message?"
  ],
@@ -71,5 +69,5 @@
   }
  ],
  "savedBy": "Senzo Tshabalala",
- "savedAt": "2026-12-13T16:35:07+00:00"
+ "savedAt": "2026-12-13T16:35:11+00:00"
 }

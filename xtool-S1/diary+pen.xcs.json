@@ -14,6 +14,11 @@
    "label": "Name to be personalized on the product",
    "type": "text",
    "canvas": "Paper Bag"
+  },
+  {
+   "label": "Name to be personalized on the product",
+   "type": "text",
+   "canvas": "front - PU Leather"
   }
  ],
  "mapping": {},
@@ -36,9 +41,18 @@
       "name": "Name to be personalized on the product"
      }
     }
+   },
+   "5e2d33a2-6d5d-490e-a13e-261e0c992b71": {
+    "elements": {
+     "5e8ad837-b2e5-483b-8fd9-53d735543062": {
+      "shrinkBy": 2,
+      "role": "editable",
+      "name": "Name to be personalized on the product"
+     }
+    }
    }
   }
  },
  "state": {},
- "savedAt": "2026-12-13T16:41:47+00:00"
+ "savedAt": "2026-12-13T16:42:08+00:00"
 }

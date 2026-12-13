@@ -66,8 +66,25 @@
     ]
    },
    "except": []
+  },
+  {
+   "id": "photo",
+   "name": "Photo",
+   "all": {
+    "kind": "xtool",
+    "ways": [
+     {
+      "path": "xtool-f1-ultra/R200 Diary.xcs",
+      "canvas": "1ad32d6e-d675-4a7e-9341-98b1f6c1a045",
+      "canvasTitle": "Photo",
+      "machine": "F1 Ultra",
+      "mapping": {}
+     }
+    ]
+   },
+   "except": []
   }
  ],
  "savedBy": "Senzo Tshabalala",
- "savedAt": "2026-12-13T16:35:11+00:00"
+ "savedAt": "2026-12-13T16:36:26+00:00"
 }

@@ -9,6 +9,11 @@
    "label": "Name to be personalized on the product",
    "type": "text",
    "canvas": "Box + Message"
+  },
+  {
+   "label": "Name to be personalized on the product",
+   "type": "text",
+   "canvas": "Paper Bag"
   }
  ],
  "mapping": {},
@@ -22,9 +27,18 @@
       "name": "Name to be personalized on the product"
      }
     }
+   },
+   "9d38b33a-44cc-411c-86ba-9f829932447e": {
+    "elements": {
+     "9612482b-bba8-488d-89b1-945261bc3d50": {
+      "shrinkBy": 2,
+      "role": "editable",
+      "name": "Name to be personalized on the product"
+     }
+    }
    }
   }
  },
  "state": {},
- "savedAt": "2026-12-13T16:41:40+00:00"
+ "savedAt": "2026-12-13T16:41:47+00:00"
 }

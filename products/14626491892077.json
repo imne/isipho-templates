@@ -34,8 +34,27 @@
     ]
    },
    "except": []
+  },
+  {
+   "id": "paper-bag",
+   "name": "Paper Bag",
+   "all": {
+    "kind": "xtool",
+    "ways": [
+     {
+      "path": "xtool-S1/diary+pen.xcs",
+      "canvas": "9d38b33a-44cc-411c-86ba-9f829932447e",
+      "canvasTitle": "Paper Bag",
+      "machine": "S1",
+      "mapping": {
+       "Name to be personalized on the product": "Name to be personalized on the product?"
+      }
+     }
+    ]
+   },
+   "except": []
   }
  ],
  "savedBy": "Senzo Tshabalala",
- "savedAt": "2026-12-13T16:41:43+00:00"
+ "savedAt": "2026-12-13T16:41:50+00:00"
 }

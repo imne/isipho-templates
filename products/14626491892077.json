@@ -1,0 +1,41 @@
+{
+ "version": 1,
+ "id": "14626491892077",
+ "title": "Diary + Pen Personalised Gift Set",
+ "variants": [
+  "Green / A5 / Black",
+  "Brown / A5 / Black",
+  "Grey / A5 / Black",
+  "Red / A5 / Black",
+  "Blue / A5 / Black",
+  "Black / A5 / Black"
+ ],
+ "notLasered": [],
+ "optional": [
+  "What message would you like to add to the box?",
+  "Would you like to add a custom message to the back of the diary?"
+ ],
+ "parts": [
+  {
+   "id": "box-message",
+   "name": "Box + Message",
+   "all": {
+    "kind": "xtool",
+    "ways": [
+     {
+      "path": "xtool-S1/diary+pen.xcs",
+      "canvas": "875c10b6-dc92-434b-8e0d-a1512b74c4d3",
+      "canvasTitle": "Box + Message",
+      "machine": "S1",
+      "mapping": {
+       "Name to be personalized on the product": "Name to be personalized on the product?"
+      }
+     }
+    ]
+   },
+   "except": []
+  }
+ ],
+ "savedBy": "Senzo Tshabalala",
+ "savedAt": "2026-12-13T16:41:43+00:00"
+}

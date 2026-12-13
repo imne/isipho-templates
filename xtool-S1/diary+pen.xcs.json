@@ -1,0 +1,30 @@
+{
+ "version": 1,
+ "source": "xtool-S1/diary+pen.xcs",
+ "sourceSha": "09df7794b38a4ce42257a76109e79911b4146fc2224deb31e2fc4bbd971cf313",
+ "machine": "S1",
+ "product": "",
+ "fields": [
+  {
+   "label": "Name to be personalized on the product",
+   "type": "text",
+   "canvas": "Box + Message"
+  }
+ ],
+ "mapping": {},
+ "config": {
+  "canvases": {
+   "875c10b6-dc92-434b-8e0d-a1512b74c4d3": {
+    "elements": {
+     "3cb03faa-74d1-4ec3-9dcb-e57104e675d4": {
+      "shrinkBy": 2,
+      "role": "editable",
+      "name": "Name to be personalized on the product"
+     }
+    }
+   }
+  }
+ },
+ "state": {},
+ "savedAt": "2026-12-13T16:41:40+00:00"
+}

@@ -1,0 +1,30 @@
+{
+ "version": 1,
+ "source": "xtool-F2-UV/Pen - FINAL.xcs",
+ "sourceSha": "e4439e8b94a136b299f1caebbf0d5207a419de630773ac03fe5b682fb1d26564",
+ "machine": "F2 Ultra UV",
+ "product": "",
+ "fields": [
+  {
+   "label": "Name to be personalized on the product",
+   "type": "text",
+   "canvas": "Pen"
+  }
+ ],
+ "mapping": {},
+ "config": {
+  "canvases": {
+   "7d68cda8-8cee-4dc9-94ed-f046d1f3240b": {
+    "elements": {
+     "be7c566f-98b0-4f68-ab7f-89bce0b22292": {
+      "shrinkBy": 2,
+      "role": "editable",
+      "name": "Name to be personalized on the product"
+     }
+    }
+   }
+  }
+ },
+ "state": {},
+ "savedAt": "2026-12-13T16:44:21+00:00"
+}

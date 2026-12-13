@@ -11,6 +11,11 @@
    "canvas": "Box + Message"
   },
   {
+   "label": "What message would you like to add to",
+   "type": "text",
+   "canvas": "Box + Message"
+  },
+  {
    "label": "Name to be personalized on the product",
    "type": "text",
    "canvas": "Paper Bag"
@@ -30,6 +35,11 @@
       "shrinkBy": 2,
       "role": "editable",
       "name": "Name to be personalized on the product"
+     },
+     "80a43848-47ce-4656-9535-f297e3fa21b4": {
+      "shrinkBy": 2,
+      "role": "editable",
+      "name": "What message would you like to add to"
      }
     }
    },
@@ -54,5 +64,5 @@
   }
  },
  "state": {},
- "savedAt": "2026-12-13T16:42:08+00:00"
+ "savedAt": "2026-12-13T16:42:39+00:00"
 }

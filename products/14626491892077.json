@@ -14,7 +14,8 @@
   "Details verified",
   "What message would you like to add to the box",
   "Would you like to add a custom message to the back of the diary",
-  "Name to be personalized on the product"
+  "Name to be personalized on the product",
+  "Diary colour photo"
  ],
  "optional": [
   "What message would you like to add to the box?",
@@ -100,5 +101,5 @@
   }
  ],
  "savedBy": "Senzo Tshabalala",
- "savedAt": "2026-12-13T16:43:43+00:00"
+ "savedAt": "2026-12-13T16:43:47+00:00"
 }

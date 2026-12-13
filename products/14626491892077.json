@@ -28,7 +28,8 @@
       "canvasTitle": "Box + Message",
       "machine": "S1",
       "mapping": {
-       "Name to be personalized on the product": "Name to be personalized on the product?"
+       "Name to be personalized on the product": "Name to be personalized on the product?",
+       "What message would you like to add to": "What message would you like to add to the box?"
       }
      }
     ]
@@ -75,5 +76,5 @@
   }
  ],
  "savedBy": "Senzo Tshabalala",
- "savedAt": "2026-12-13T16:42:12+00:00"
+ "savedAt": "2026-12-13T16:42:43+00:00"
 }

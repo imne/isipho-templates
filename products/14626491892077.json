@@ -73,8 +73,27 @@
     ]
    },
    "except": []
+  },
+  {
+   "id": "back-pu-leather",
+   "name": "Back -PU Leather",
+   "all": {
+    "kind": "xtool",
+    "ways": [
+     {
+      "path": "xtool-S1/diary+pen.xcs",
+      "canvas": "443da2f3-a542-4302-909e-ae87d05a5347",
+      "canvasTitle": "back -PU Leather",
+      "machine": "S1",
+      "mapping": {
+       "Would you like to add a custom message": "Would you like to add a custom message to the back of the diary?"
+      }
+     }
+    ]
+   },
+   "except": []
   }
  ],
  "savedBy": "Senzo Tshabalala",
- "savedAt": "2026-12-13T16:42:43+00:00"
+ "savedAt": "2026-12-13T16:43:11+00:00"
 }

@@ -11,7 +11,8 @@
   "Black / A5 / Black"
  ],
  "notLasered": [
-  "Details verified"
+  "Details verified",
+  "What message would you like to add to the box"
  ],
  "optional": [
   "What message would you like to add to the box?",
@@ -97,5 +98,5 @@
   }
  ],
  "savedBy": "Senzo Tshabalala",
- "savedAt": "2026-12-13T16:43:26+00:00"
+ "savedAt": "2026-12-13T16:43:30+00:00"
 }

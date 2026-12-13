@@ -3,7 +3,9 @@
  "id": "14626506047853",
  "title": "Bottle Opener Keyring",
  "variants": [],
- "notLasered": [],
+ "notLasered": [
+  "gift bag photo-s"
+ ],
  "optional": [
   "Message to be added on the back?"
  ],
@@ -47,6 +49,6 @@
    "except": []
   }
  ],
- "savedBy": "Senzo Malinga",
- "savedAt": "2026-12-08T08:56:10+00:00"
+ "savedBy": "Senzo Tshabalala",
+ "savedAt": "2026-12-13T16:39:07+00:00"
 }

@@ -8,7 +8,8 @@
  ],
  "notLasered": [
   "Details verified",
-  "Add photo on front of the diary"
+  "Add photo on front of the diary",
+  "Diary back message"
  ],
  "optional": [
   "diary back message?"
@@ -91,5 +92,5 @@
   }
  ],
  "savedBy": "Senzo Tshabalala",
- "savedAt": "2026-12-13T16:37:45+00:00"
+ "savedAt": "2026-12-13T16:38:00+00:00"
 }

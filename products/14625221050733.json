@@ -10,7 +10,8 @@
   "Details verified",
   "Add photo on front of the diary",
   "Diary back message",
-  "Name to be personalised on the diary"
+  "Name to be personalised on the diary",
+  "gift bag photo-s"
  ],
  "optional": [
   "diary back message?"
@@ -93,5 +94,5 @@
   }
  ],
  "savedBy": "Senzo Tshabalala",
- "savedAt": "2026-12-13T16:38:06+00:00"
+ "savedAt": "2026-12-13T16:38:11+00:00"
 }

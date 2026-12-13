@@ -5,7 +5,8 @@
  "variants": [],
  "notLasered": [
   "gift bag photo-s",
-  "Details verified"
+  "Details verified",
+  "Message to be added on the back"
  ],
  "optional": [
   "Message to be added on the back?"
@@ -51,5 +52,5 @@
   }
  ],
  "savedBy": "Senzo Tshabalala",
- "savedAt": "2026-12-13T16:39:17+00:00"
+ "savedAt": "2026-12-13T16:39:23+00:00"
 }

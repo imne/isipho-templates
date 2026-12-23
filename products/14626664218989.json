@@ -34,6 +34,15 @@
       "mapping": {
        "Name to be personalized on the product": "Name to be personalized on the product?"
       }
+     },
+     {
+      "path": "xtool-f1-ultra/PU Leather Wallet.xcs",
+      "canvas": "a3e3cbc8-93d2-4d12-a9b8-4eb817a5d96c",
+      "canvasTitle": "wallet front",
+      "machine": "F1 Ultra",
+      "mapping": {
+       "Name to be personalized on the product": "Name to be personalized on the product?"
+      }
      }
     ]
    },
@@ -60,5 +69,5 @@
   }
  ],
  "savedBy": "Senzo Tshabalala",
- "savedAt": "2026-12-23T08:01:11+00:00"
+ "savedAt": "2026-12-23T08:01:35+00:00"
 }

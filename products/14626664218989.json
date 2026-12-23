@@ -29,8 +29,27 @@
     ]
    },
    "except": []
+  },
+  {
+   "id": "inside-wallet",
+   "name": "Inside wallet",
+   "all": {
+    "kind": "xtool",
+    "ways": [
+     {
+      "path": "xtool-f1/PU Leather Wallet.xcs",
+      "canvas": "a7b6cf40-0596-4b45-be58-9a00e1434a8e",
+      "canvasTitle": "inside wallet",
+      "machine": "F1",
+      "mapping": {
+       "Message to be added on the inside of": "Message to be added on the inside of the wallet"
+      }
+     }
+    ]
+   },
+   "except": []
   }
  ],
  "savedBy": "Senzo Tshabalala",
- "savedAt": "2026-12-23T07:59:58+00:00"
+ "savedAt": "2026-12-23T08:00:09+00:00"
 }

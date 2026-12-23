@@ -26,8 +26,27 @@
     ]
    },
    "except": []
+  },
+  {
+   "id": "prestige-single",
+   "name": "Prestige single",
+   "all": {
+    "kind": "xtool",
+    "ways": [
+     {
+      "path": "xtool-p2s/Whiskey-Set.xcs",
+      "canvas": "fd2627a6-9ea4-497c-bb2c-9da6bbadd73d",
+      "canvasTitle": "prestige single",
+      "machine": "P2S",
+      "mapping": {
+       "Message on wooden box": "Message on wooden box"
+      }
+     }
+    ]
+   },
+   "except": []
   }
  ],
  "savedBy": "Senzo Tshabalala",
- "savedAt": "2026-12-23T07:57:59+00:00"
+ "savedAt": "2026-12-23T07:58:34+00:00"
 }

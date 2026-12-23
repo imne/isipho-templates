@@ -122,7 +122,10 @@
       "canvasTitle": "back wallet",
       "machine": "F2 Ultra UV",
       "mapping": {
-       "back of wallet message": "back of wallet message"
+       "back of wallet message": [
+        "Message on the back of wallet",
+        "back of wallet message"
+       ]
       }
      }
     ]
@@ -131,5 +134,5 @@
   }
  ],
  "savedBy": "Senzo Tshabalala",
- "savedAt": "2026-12-23T08:08:05+00:00"
+ "savedAt": "2026-12-23T08:08:15+00:00"
 }

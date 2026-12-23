@@ -34,6 +34,11 @@
    "label": "Name to be personalized on the product",
    "type": "text",
    "canvas": "Wallet Box"
+  },
+  {
+   "label": "Custom Message on the wallet box",
+   "type": "text",
+   "canvas": "Wallet Box"
   }
  ],
  "mapping": {},
@@ -63,6 +68,11 @@
       "shrinkBy": 2,
       "role": "editable",
       "name": "Name to be personalized on the product"
+     },
+     "f7acea4f-42cf-4ad7-9e74-2fa2220b1a03": {
+      "shrinkBy": 2,
+      "role": "editable",
+      "name": "Custom Message on the wallet box"
      }
     }
    },
@@ -95,5 +105,5 @@
   }
  },
  "state": {},
- "savedAt": "2026-12-23T08:06:53+00:00"
+ "savedAt": "2026-12-23T08:07:34+00:00"
 }

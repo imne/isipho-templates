@@ -91,7 +91,10 @@
       "canvasTitle": "Photo Wallet",
       "machine": "F2 Ultra UV",
       "mapping": {
-       "wallet photo": "wallet photo?"
+       "wallet photo": [
+        "Photo/logo inside wallet",
+        "wallet photo?"
+       ]
       }
      }
     ]
@@ -144,5 +147,5 @@
   }
  ],
  "savedBy": "Senzo Tshabalala",
- "savedAt": "2026-12-23T08:08:55+00:00"
+ "savedAt": "2026-12-23T08:09:08+00:00"
 }

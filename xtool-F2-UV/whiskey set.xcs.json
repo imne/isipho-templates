@@ -19,6 +19,11 @@
    "label": "Name to be personalized on the product",
    "type": "text",
    "canvas": "Tongs"
+  },
+  {
+   "label": "Name to be personalized on the product",
+   "type": "text",
+   "canvas": "COASTER - NO MESSAGE"
   }
  ],
  "mapping": {},
@@ -46,9 +51,18 @@
       "name": "Name to be personalized on the product"
      }
     }
+   },
+   "b39bf6a7-d412-41b2-bd48-869fb8936655": {
+    "elements": {
+     "62ba15d9-55fe-4e0e-a268-179ec4e4c09b": {
+      "shrinkBy": 2,
+      "role": "editable",
+      "name": "Name to be personalized on the product"
+     }
+    }
    }
   }
  },
  "state": {},
- "savedAt": "2026-12-23T07:54:02+00:00"
+ "savedAt": "2026-12-23T07:54:10+00:00"
 }

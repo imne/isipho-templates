@@ -87,8 +87,27 @@
     ]
    },
    "except": []
+  },
+  {
+   "id": "double-whiskey-set",
+   "name": "Double Whiskey Set",
+   "all": {
+    "kind": "xtool",
+    "ways": [
+     {
+      "path": "xtool-p2s/Whiskey-Set.xcs",
+      "canvas": "99e34e9a-1d4b-47df-b2ca-1bab2ed7547e",
+      "canvasTitle": "Double Whiskey Set",
+      "machine": "P2S",
+      "mapping": {
+       "Name to be personalized on the product": "Name to be personalized on the product?"
+      }
+     }
+    ]
+   },
+   "except": []
   }
  ],
  "savedBy": "Senzo Tshabalala",
- "savedAt": "2026-12-23T07:55:18+00:00"
+ "savedAt": "2026-12-23T07:56:29+00:00"
 }

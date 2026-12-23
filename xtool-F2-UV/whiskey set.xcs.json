@@ -21,6 +21,11 @@
    "canvas": "Tongs"
   },
   {
+   "label": "Initials on stones",
+   "type": "text",
+   "canvas": "whiskey stones"
+  },
+  {
    "label": "Name to be personalized on the product",
    "type": "text",
    "canvas": "COASTER - NO MESSAGE"
@@ -60,9 +65,18 @@
       "name": "Name to be personalized on the product"
      }
     }
+   },
+   "bf6f688d-c8b2-486b-8bd1-2ed4f6f49285": {
+    "elements": {
+     "e2cf47ed-5a43-45ba-9903-bffec06ac134": {
+      "shrinkBy": 2,
+      "role": "editable",
+      "name": "Initials on stones"
+     }
+    }
    }
   }
  },
  "state": {},
- "savedAt": "2026-12-23T07:54:10+00:00"
+ "savedAt": "2026-12-23T07:54:47+00:00"
 }

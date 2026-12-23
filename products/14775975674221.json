@@ -39,7 +39,8 @@
       "canvasTitle": "prestige single",
       "machine": "P2S",
       "mapping": {
-       "Message on wooden box": "Message on wooden box"
+       "Message on wooden box": "Message on wooden box",
+       "wooden box photo": "wooden box photo"
       }
      }
     ]
@@ -48,5 +49,5 @@
   }
  ],
  "savedBy": "Senzo Tshabalala",
- "savedAt": "2026-12-23T07:58:34+00:00"
+ "savedAt": "2026-12-23T07:59:03+00:00"
 }

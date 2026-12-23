@@ -68,8 +68,27 @@
     ]
    },
    "except": []
+  },
+  {
+   "id": "whiskey-stones",
+   "name": "Whiskey stones",
+   "all": {
+    "kind": "xtool",
+    "ways": [
+     {
+      "path": "xtool-F2-UV/whiskey set.xcs",
+      "canvas": "bf6f688d-c8b2-486b-8bd1-2ed4f6f49285",
+      "canvasTitle": "whiskey stones",
+      "machine": "F2 Ultra UV",
+      "mapping": {
+       "Initials on stones": "Initials on stones"
+      }
+     }
+    ]
+   },
+   "except": []
   }
  ],
  "savedBy": "Senzo Tshabalala",
- "savedAt": "2026-12-23T07:54:13+00:00"
+ "savedAt": "2026-12-23T07:54:51+00:00"
 }

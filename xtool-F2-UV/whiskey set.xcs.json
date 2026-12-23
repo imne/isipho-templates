@@ -9,6 +9,11 @@
    "label": "Name to be personalized on the product",
    "type": "text",
    "canvas": "Slate Coaster"
+  },
+  {
+   "label": "Optional Coaster Message",
+   "type": "text",
+   "canvas": "Slate Coaster"
   }
  ],
  "mapping": {},
@@ -20,11 +25,16 @@
       "shrinkBy": 2,
       "role": "editable",
       "name": "Name to be personalized on the product"
+     },
+     "7ebfef97-a6a2-4657-965d-d95be7ff8daf": {
+      "shrinkBy": 2,
+      "role": "editable",
+      "name": "Optional Coaster Message"
      }
     }
    }
   }
  },
  "state": {},
- "savedAt": "2026-12-23T07:53:44+00:00"
+ "savedAt": "2026-12-23T07:53:54+00:00"
 }

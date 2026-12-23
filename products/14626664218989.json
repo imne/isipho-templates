@@ -110,7 +110,10 @@
       "canvasTitle": "Metal Part",
       "machine": "F2 Ultra UV",
       "mapping": {
-       "Wallet Initials": "Wallet Initials"
+       "Wallet Initials": [
+        "Add initials",
+        "Wallet Initials"
+       ]
       }
      }
     ]
@@ -141,5 +144,5 @@
   }
  ],
  "savedBy": "Senzo Tshabalala",
- "savedAt": "2026-12-23T08:08:45+00:00"
+ "savedAt": "2026-12-23T08:08:55+00:00"
 }

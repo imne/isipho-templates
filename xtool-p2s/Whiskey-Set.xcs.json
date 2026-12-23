@@ -19,6 +19,11 @@
    "label": "wooden box photo",
    "type": "photo",
    "canvas": "Double Whiskey Set"
+  },
+  {
+   "label": "Message on wooden box",
+   "type": "text",
+   "canvas": "prestige single"
   }
  ],
  "mapping": {},
@@ -41,9 +46,18 @@
       "name": "wooden box photo"
      }
     }
+   },
+   "fd2627a6-9ea4-497c-bb2c-9da6bbadd73d": {
+    "elements": {
+     "19e80795-e7ef-47f4-8fc8-d050da86ff2d": {
+      "shrinkBy": 2,
+      "role": "editable",
+      "name": "Message on wooden box"
+     }
+    }
    }
   }
  },
  "state": {},
- "savedAt": "2026-12-23T07:57:00+00:00"
+ "savedAt": "2026-12-23T07:58:30+00:00"
 }

@@ -1,0 +1,30 @@
+{
+ "version": 1,
+ "source": "xtool-F2-UV/PU Leather Wallet.xcs",
+ "sourceSha": "41226fa0f570d4bf3ab38042256b70c81e190cb2c2a1376d6700d58ccf338b68",
+ "machine": "F2 Ultra UV",
+ "product": "",
+ "fields": [
+  {
+   "label": "Name to be personalized on the product",
+   "type": "text",
+   "canvas": "wallet front"
+  }
+ ],
+ "mapping": {},
+ "config": {
+  "canvases": {
+   "a3e3cbc8-93d2-4d12-a9b8-4eb817a5d96c": {
+    "elements": {
+     "61b48020-63d7-4336-bd51-6be64fd50868": {
+      "shrinkBy": 2,
+      "role": "editable",
+      "name": "Name to be personalized on the product"
+     }
+    }
+   }
+  }
+ },
+ "state": {},
+ "savedAt": "2026-12-23T08:01:07+00:00"
+}

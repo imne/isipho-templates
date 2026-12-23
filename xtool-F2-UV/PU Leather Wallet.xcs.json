@@ -21,6 +21,11 @@
    "canvas": "Inside wallet"
   },
   {
+   "label": "back of wallet message",
+   "type": "text",
+   "canvas": "back wallet"
+  },
+  {
    "label": "Wallet Initials",
    "type": "text",
    "canvas": "Metal Part"
@@ -77,9 +82,18 @@
       "name": "Wallet Initials"
      }
     }
+   },
+   "025027a0-b934-4c07-affa-49c20e055baa": {
+    "elements": {
+     "6c7be725-92bd-4426-9325-f8b865eb4453": {
+      "shrinkBy": 2,
+      "role": "editable",
+      "name": "back of wallet message"
+     }
+    }
    }
   }
  },
  "state": {},
- "savedAt": "2026-12-23T08:04:23+00:00"
+ "savedAt": "2026-12-23T08:04:44+00:00"
 }

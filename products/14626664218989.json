@@ -71,6 +71,15 @@
       "mapping": {
        "Message to be added on the inside of": "Message to be added on the inside of the wallet"
       }
+     },
+     {
+      "path": "xtool-f1-ultra/PU Leather Wallet.xcs",
+      "canvas": "4988b41e-0370-485d-913c-fc3a25aa670e",
+      "canvasTitle": "Inside wallet",
+      "machine": "F1 Ultra",
+      "mapping": {
+       "Message to be added on the inside of": "Message to be added on the inside of the wallet"
+      }
      }
     ]
    },
@@ -78,5 +87,5 @@
   }
  ],
  "savedBy": "Senzo Tshabalala",
- "savedAt": "2026-12-23T08:01:49+00:00"
+ "savedAt": "2026-12-23T08:02:52+00:00"
 }

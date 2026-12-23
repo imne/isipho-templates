@@ -1,0 +1,30 @@
+{
+ "version": 1,
+ "source": "xtool-f1/PU Leather Wallet.xcs",
+ "sourceSha": "f7f6be288f55868cbccbab64e96a63a4858afb9bf809c237b9f413bd94e9ad3f",
+ "machine": "F1",
+ "product": "",
+ "fields": [
+  {
+   "label": "Name to be personalized on the product",
+   "type": "text",
+   "canvas": "Wallet-Front"
+  }
+ ],
+ "mapping": {},
+ "config": {
+  "canvases": {
+   "c45ebe85-8e4d-412c-a814-29dd77b17977": {
+    "elements": {
+     "54a4e6e8-ce99-4ad1-99e4-563a4cbf90ba": {
+      "shrinkBy": 2,
+      "role": "editable",
+      "name": "Name to be personalized on the product"
+     }
+    }
+   }
+  }
+ },
+ "state": {},
+ "savedAt": "2026-12-23T07:59:55+00:00"
+}

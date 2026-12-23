@@ -69,7 +69,10 @@
       "canvasTitle": "Inside wallet",
       "machine": "F2 Ultra UV",
       "mapping": {
-       "Message to be added on the inside of": "Message to be added on the inside of the wallet"
+       "Message to be added on the inside of": [
+        "Message on the inside of the wallet",
+        "Message to be added on the inside of the wallet"
+       ]
       }
      }
     ]
@@ -138,5 +141,5 @@
   }
  ],
  "savedBy": "Senzo Tshabalala",
- "savedAt": "2026-12-23T08:08:36+00:00"
+ "savedAt": "2026-12-23T08:08:45+00:00"
 }

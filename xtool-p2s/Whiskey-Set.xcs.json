@@ -1,0 +1,30 @@
+{
+ "version": 1,
+ "source": "xtool-p2s/Whiskey-Set.xcs",
+ "sourceSha": "2f3cc54b8daffcb513eed4c332d63237369a13159b49e3249f4381c4ab3a3cd5",
+ "machine": "P2S",
+ "product": "",
+ "fields": [
+  {
+   "label": "Name to be personalized on the product",
+   "type": "text",
+   "canvas": "Double Whiskey Set"
+  }
+ ],
+ "mapping": {},
+ "config": {
+  "canvases": {
+   "99e34e9a-1d4b-47df-b2ca-1bab2ed7547e": {
+    "elements": {
+     "dfb3860e-2e42-4c7e-87aa-1b40a532e07d": {
+      "shrinkBy": 2,
+      "role": "editable",
+      "name": "Name to be personalized on the product"
+     }
+    }
+   }
+  }
+ },
+ "state": {},
+ "savedAt": "2026-12-23T07:56:25+00:00"
+}

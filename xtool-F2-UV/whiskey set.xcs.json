@@ -1,0 +1,30 @@
+{
+ "version": 1,
+ "source": "xtool-F2-UV/whiskey set.xcs",
+ "sourceSha": "0dd8fa76476a024763ce042468b206c7e6925563012b137df5ee0e9ef00f27b1",
+ "machine": "F2 Ultra UV",
+ "product": "",
+ "fields": [
+  {
+   "label": "Name to be personalized on the product",
+   "type": "text",
+   "canvas": "Slate Coaster"
+  }
+ ],
+ "mapping": {},
+ "config": {
+  "canvases": {
+   "8546d8ea-356d-44bd-a108-8851c1d9478b": {
+    "elements": {
+     "3f710f6b-0a70-4b70-b18e-a2e7c4ead9d2": {
+      "shrinkBy": 2,
+      "role": "editable",
+      "name": "Name to be personalized on the product"
+     }
+    }
+   }
+  }
+ },
+ "state": {},
+ "savedAt": "2026-12-23T07:53:44+00:00"
+}

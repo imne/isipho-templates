@@ -101,7 +101,8 @@
       "machine": "P2S",
       "mapping": {
        "Name to be personalized on the product": "Name to be personalized on the product?",
-       "Wooden box message": "Wooden box message"
+       "Wooden box message": "Wooden box message",
+       "wooden box photo": "wooden box photo"
       }
      }
     ]
@@ -110,5 +111,5 @@
   }
  ],
  "savedBy": "Senzo Tshabalala",
- "savedAt": "2026-12-23T07:56:43+00:00"
+ "savedAt": "2026-12-23T07:57:05+00:00"
 }

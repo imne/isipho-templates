@@ -21,6 +21,11 @@
    "canvas": "Inside wallet"
   },
   {
+   "label": "Wallet Initials",
+   "type": "text",
+   "canvas": "Metal Part"
+  },
+  {
    "label": "Name to be personalized on the product",
    "type": "text",
    "canvas": "Wallet Box"
@@ -63,9 +68,18 @@
       "name": "wallet photo"
      }
     }
+   },
+   "66bebe4c-4398-41ab-ba6f-e6fb1ebe4a30": {
+    "elements": {
+     "429bec51-8043-4574-8664-5427761da15f": {
+      "shrinkBy": 2,
+      "role": "editable",
+      "name": "Wallet Initials"
+     }
+    }
    }
   }
  },
  "state": {},
- "savedAt": "2026-12-23T08:04:10+00:00"
+ "savedAt": "2026-12-23T08:04:23+00:00"
 }

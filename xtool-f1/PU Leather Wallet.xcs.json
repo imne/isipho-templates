@@ -9,6 +9,11 @@
    "label": "Name to be personalized on the product",
    "type": "text",
    "canvas": "Wallet-Front"
+  },
+  {
+   "label": "Message to be added on the inside of",
+   "type": "text",
+   "canvas": "inside wallet"
   }
  ],
  "mapping": {},
@@ -22,9 +27,18 @@
       "name": "Name to be personalized on the product"
      }
     }
+   },
+   "a7b6cf40-0596-4b45-be58-9a00e1434a8e": {
+    "elements": {
+     "50a4bde0-b911-46b5-8455-39344b2c577d": {
+      "shrinkBy": 2,
+      "role": "editable",
+      "name": "Message to be added on the inside of"
+     }
+    }
    }
   }
  },
  "state": {},
- "savedAt": "2026-12-23T07:59:55+00:00"
+ "savedAt": "2026-12-23T08:00:06+00:00"
 }

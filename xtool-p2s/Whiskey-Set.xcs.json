@@ -24,6 +24,11 @@
    "label": "Message on wooden box",
    "type": "text",
    "canvas": "prestige single"
+  },
+  {
+   "label": "wooden box photo",
+   "type": "photo",
+   "canvas": "prestige single"
   }
  ],
  "mapping": {},
@@ -53,11 +58,15 @@
       "shrinkBy": 2,
       "role": "editable",
       "name": "Message on wooden box"
+     },
+     "ce8af907-1d33-40ef-beb1-d94bf67bdd4d": {
+      "role": "editable",
+      "name": "wooden box photo"
      }
     }
    }
   }
  },
  "state": {},
- "savedAt": "2026-12-23T07:58:30+00:00"
+ "savedAt": "2026-12-23T07:58:59+00:00"
 }

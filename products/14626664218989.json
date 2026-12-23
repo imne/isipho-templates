@@ -1,0 +1,36 @@
+{
+ "version": 1,
+ "id": "14626664218989",
+ "title": "Premium Men's PU Leather Wallet",
+ "variants": [
+  "Brown",
+  "Black"
+ ],
+ "notLasered": [],
+ "optional": [
+  "Message to be added on the inside of the wallet"
+ ],
+ "parts": [
+  {
+   "id": "wallet-front",
+   "name": "Wallet-Front",
+   "all": {
+    "kind": "xtool",
+    "ways": [
+     {
+      "path": "xtool-f1/PU Leather Wallet.xcs",
+      "canvas": "c45ebe85-8e4d-412c-a814-29dd77b17977",
+      "canvasTitle": "Wallet-Front",
+      "machine": "F1",
+      "mapping": {
+       "Name to be personalized on the product": "Name to be personalized on the product?"
+      }
+     }
+    ]
+   },
+   "except": []
+  }
+ ],
+ "savedBy": "Senzo Tshabalala",
+ "savedAt": "2026-12-23T07:59:58+00:00"
+}

@@ -75,6 +75,18 @@
          "Cufflink Initials"
         ]
        }
+      },
+      {
+       "path": "xtool-f1-ultra/Cufflinks.xcs",
+       "canvas": "b7bd5076-db0f-417a-822e-8dbb2e9017f3",
+       "canvasTitle": "Black Cufflinks",
+       "machine": "F1 Ultra",
+       "mapping": {
+        "Cufflink Initials": [
+         "Initials to engrave on Cufflinks",
+         "Cufflink Initials"
+        ]
+       }
       }
      ]
     }
@@ -82,5 +94,5 @@
   }
  ],
  "savedBy": "Senzo Tshabalala",
- "savedAt": "2026-12-24T18:54:38+00:00"
+ "savedAt": "2026-12-24T18:54:45+00:00"
 }

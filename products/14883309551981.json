@@ -6,7 +6,9 @@
   "Brown",
   "Black"
  ],
- "notLasered": [],
+ "notLasered": [
+  "Wallet Colour"
+ ],
  "optional": [
   "Message on the inside of the wallet?"
  ],
@@ -96,5 +98,5 @@
   }
  ],
  "savedBy": "Senzo Tshabalala",
- "savedAt": "2026-12-24T19:59:26+00:00"
+ "savedAt": "2026-12-24T20:00:05+00:00"
 }

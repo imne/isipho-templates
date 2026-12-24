@@ -23,7 +23,10 @@
       "canvasTitle": "Small Cufflinks",
       "machine": "F2 Ultra UV",
       "mapping": {
-       "Initials to engrave on Cufflinks": "Initials to engrave on Cufflinks"
+       "Initials to engrave on Cufflinks": [
+        "Cufflink Initials",
+        "Initials to engrave on Cufflinks"
+       ]
       }
      }
     ]
@@ -32,5 +35,5 @@
   }
  ],
  "savedBy": "Senzo Tshabalala",
- "savedAt": "2026-12-24T18:52:47+00:00"
+ "savedAt": "2026-12-24T18:52:56+00:00"
 }

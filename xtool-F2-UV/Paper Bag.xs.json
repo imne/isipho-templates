@@ -9,6 +9,11 @@
    "label": "Name to be personalised on the paper bag",
    "type": "text",
    "canvas": "{panel}1"
+  },
+  {
+   "label": "photo/logo on gift bag",
+   "type": "photo",
+   "canvas": "{panel}1"
   }
  ],
  "mapping": {},
@@ -20,11 +25,15 @@
       "shrinkBy": 2,
       "role": "editable",
       "name": "Name to be personalised on the paper bag"
+     },
+     "08ca4e53-146e-484d-a3e0-1c647bf5f4d7": {
+      "role": "editable",
+      "name": "photo/logo on gift bag"
      }
     }
    }
   }
  },
  "state": {},
- "savedAt": "2026-12-24T20:08:42+00:00"
+ "savedAt": "2026-12-24T20:08:49+00:00"
 }

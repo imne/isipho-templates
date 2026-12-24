@@ -8,6 +8,11 @@
   {
    "label": "Name to be personalized on the product",
    "type": "text",
+   "canvas": "BLACK - front"
+  },
+  {
+   "label": "Name to be personalized on the product",
+   "type": "text",
    "canvas": "NORMAL - FRONT"
   }
  ],
@@ -22,9 +27,18 @@
       "name": "Name to be personalized on the product"
      }
     }
+   },
+   "3f48a4ed-17da-4aac-a415-ba3393ae003b": {
+    "elements": {
+     "a64704a8-e30d-4452-9c02-4640c8e13d92": {
+      "shrinkBy": 2,
+      "role": "editable",
+      "name": "Name to be personalized on the product"
+     }
+    }
    }
   }
  },
  "state": {},
- "savedAt": "2026-12-24T18:56:51+00:00"
+ "savedAt": "2026-12-24T18:57:02+00:00"
 }

@@ -10,6 +10,10 @@
   "Silver with Black"
  ],
  "notLasered": [],
+ "optional": [
+  "Message to add on the back of the Bracelet",
+  "Would you like to add an optional message on the bracelet box"
+ ],
  "parts": [
   {
    "id": "front",
@@ -23,7 +27,10 @@
       "canvasTitle": "Front",
       "machine": "F2 Ultra UV",
       "mapping": {
-       "name-silver": "Person's Name to personalised on the front of the bracelet"
+       "name-silver": [
+        "Name to be personalised (same on all the products)",
+        "Person's Name to personalised on the front of the bracelet"
+       ]
       }
      }
     ]
@@ -110,6 +117,6 @@
    "except": []
   }
  ],
- "savedBy": "Senzo Malinga",
- "savedAt": "2026-12-08T00:41:40+00:00"
+ "savedBy": "Senzo Tshabalala",
+ "savedAt": "2026-12-24T19:38:10+00:00"
 }

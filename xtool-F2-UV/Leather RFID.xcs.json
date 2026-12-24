@@ -1,0 +1,30 @@
+{
+ "version": 1,
+ "source": "xtool-F2-UV/Leather RFID.xcs",
+ "sourceSha": "5160e4ff387781f51877357499156a8fa3741387d9fc4958d28d6debf8103764",
+ "machine": "F2 Ultra UV",
+ "product": "",
+ "fields": [
+  {
+   "label": "Name to be personalized on the wallet",
+   "type": "text",
+   "canvas": "wallet front"
+  }
+ ],
+ "mapping": {},
+ "config": {
+  "canvases": {
+   "a3e3cbc8-93d2-4d12-a9b8-4eb817a5d96c": {
+    "elements": {
+     "61b48020-63d7-4336-bd51-6be64fd50868": {
+      "shrinkBy": 2,
+      "role": "editable",
+      "name": "Name to be personalized on the wallet"
+     }
+    }
+   }
+  }
+ },
+ "state": {},
+ "savedAt": "2026-12-24T19:58:11+00:00"
+}

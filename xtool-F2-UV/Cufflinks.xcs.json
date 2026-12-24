@@ -1,0 +1,30 @@
+{
+ "version": 1,
+ "source": "xtool-F2-UV/Cufflinks.xcs",
+ "sourceSha": "e827199cd6dcc9b0a7dc362b1517be0a88fd8fdce580d38ffd8a75b56cfacdcc",
+ "machine": "F2 Ultra UV",
+ "product": "",
+ "fields": [
+  {
+   "label": "Initials to engrave on Cufflinks",
+   "type": "text",
+   "canvas": "Small Cufflinks"
+  }
+ ],
+ "mapping": {},
+ "config": {
+  "canvases": {
+   "a5c68868-b4b5-4bda-838b-ab0aa30aabc9": {
+    "elements": {
+     "5ab9d6bd-746f-467e-813d-13681dc5966a": {
+      "shrinkBy": 2,
+      "role": "editable",
+      "name": "Initials to engrave on Cufflinks"
+     }
+    }
+   }
+  }
+ },
+ "state": {},
+ "savedAt": "2026-12-24T18:52:43+00:00"
+}

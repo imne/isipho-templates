@@ -1,0 +1,30 @@
+{
+ "version": 1,
+ "source": "xtool-f1/PU Leather KeyChain.xcs",
+ "sourceSha": "597d7a66652985422df767dc1670d0c356845003839f6fa585329dc331aa1667",
+ "machine": "F1",
+ "product": "",
+ "fields": [
+  {
+   "label": "Name to be personalized on the product",
+   "type": "text",
+   "canvas": "front"
+  }
+ ],
+ "mapping": {},
+ "config": {
+  "canvases": {
+   "3f48a4ed-17da-4aac-a415-ba3393ae003b": {
+    "elements": {
+     "a64704a8-e30d-4452-9c02-4640c8e13d92": {
+      "shrinkBy": 2,
+      "role": "editable",
+      "name": "Name to be personalized on the product"
+     }
+    }
+   }
+  }
+ },
+ "state": {},
+ "savedAt": "2026-12-24T18:59:06+00:00"
+}

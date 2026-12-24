@@ -6,6 +6,11 @@
  "product": "",
  "fields": [
   {
+   "label": "photo/logo inside wallet",
+   "type": "photo",
+   "canvas": "Photo Wallet"
+  },
+  {
    "label": "Name to be personalized on the wallet",
    "type": "text",
    "canvas": "wallet front"
@@ -22,9 +27,17 @@
       "name": "Name to be personalized on the wallet"
      }
     }
+   },
+   "78b09ad9-a1c6-461e-8351-e63e21d99e24": {
+    "elements": {
+     "d7388f55-6f1d-4f93-b9ef-6765d6822365": {
+      "role": "editable",
+      "name": "photo/logo inside wallet"
+     }
+    }
    }
   }
  },
  "state": {},
- "savedAt": "2026-12-24T19:58:11+00:00"
+ "savedAt": "2026-12-24T19:58:32+00:00"
 }

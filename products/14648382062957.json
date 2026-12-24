@@ -50,7 +50,10 @@
        "canvasTitle": "Black - Front",
        "machine": "F2 Ultra UV",
        "mapping": {
-        "name-black": "Person's Name to personalised on the front of the bracelet"
+        "name-black": [
+         "Name to be personalised (same on all the products)",
+         "Person's Name to personalised on the front of the bracelet"
+        ]
        }
       }
      ]
@@ -121,5 +124,5 @@
   }
  ],
  "savedBy": "Senzo Tshabalala",
- "savedAt": "2026-12-24T19:38:22+00:00"
+ "savedAt": "2026-12-24T19:38:33+00:00"
 }

@@ -19,6 +19,11 @@
    "label": "Message on the inside of the wallet",
    "type": "text",
    "canvas": "Inside wallet"
+  },
+  {
+   "label": "wallet initials",
+   "type": "text",
+   "canvas": "Metal Part"
   }
  ],
  "mapping": {},
@@ -49,9 +54,18 @@
       "name": "Message on the inside of the wallet"
      }
     }
+   },
+   "66bebe4c-4398-41ab-ba6f-e6fb1ebe4a30": {
+    "elements": {
+     "429bec51-8043-4574-8664-5427761da15f": {
+      "shrinkBy": 2,
+      "role": "editable",
+      "name": "wallet initials"
+     }
+    }
    }
   }
  },
  "state": {},
- "savedAt": "2026-12-24T19:58:54+00:00"
+ "savedAt": "2026-12-24T19:59:23+00:00"
 }

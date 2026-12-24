@@ -1,0 +1,36 @@
+{
+ "version": 1,
+ "id": "15148980142445",
+ "title": "Personalised Paper Gift Bag",
+ "variants": [
+  "Small / Black",
+  "Medium / Black",
+  "Large / Black",
+  "Extra-Large / Black"
+ ],
+ "notLasered": [],
+ "optional": [],
+ "parts": [
+  {
+   "id": "panel-1",
+   "name": "{panel}1",
+   "all": {
+    "kind": "xtool",
+    "ways": [
+     {
+      "path": "xtool-F2-UV/Paper Bag.xs",
+      "canvas": "c6a70251-9aea-462c-9c0c-237593fd13fb",
+      "canvasTitle": "{panel}1",
+      "machine": "F2 Ultra UV",
+      "mapping": {
+       "Name to be personalised on the paper bag": "Name to be personalised on the paper bag?"
+      }
+     }
+    ]
+   },
+   "except": []
+  }
+ ],
+ "savedBy": "Senzo Tshabalala",
+ "savedAt": "2026-12-24T20:08:45+00:00"
+}

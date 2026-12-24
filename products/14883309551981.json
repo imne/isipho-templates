@@ -24,6 +24,7 @@
       "machine": "F2 Ultra UV",
       "mapping": {
        "Name to be personalized on the wallet": [
+        "Name to be personalised (same on all the products)",
         "Name to be personalized on the wallet",
         "Name to be personalized on the wallet?"
        ]
@@ -76,5 +77,5 @@
   }
  ],
  "savedBy": "Senzo Tshabalala",
- "savedAt": "2026-12-24T19:59:04+00:00"
+ "savedAt": "2026-12-24T19:59:16+00:00"
 }

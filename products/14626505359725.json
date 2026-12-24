@@ -68,6 +68,19 @@
         "Name to be personalized on the product?"
        ]
       }
+     },
+     {
+      "path": "xtool-f1/PU Leather KeyChain.xcs",
+      "canvas": "3f48a4ed-17da-4aac-a415-ba3393ae003b",
+      "canvasTitle": "front",
+      "machine": "F1",
+      "mapping": {
+       "Name to be personalized on the product": [
+        "Name to be personalized on the product",
+        "Name to be personalised (same on all the products)",
+        "Name to be personalized on the product?"
+       ]
+      }
      }
     ]
    },
@@ -117,5 +130,5 @@
   }
  ],
  "savedBy": "Senzo Tshabalala",
- "savedAt": "2026-12-24T18:59:10+00:00"
+ "savedAt": "2026-12-24T18:59:16+00:00"
 }

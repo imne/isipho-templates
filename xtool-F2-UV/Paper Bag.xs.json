@@ -1,0 +1,30 @@
+{
+ "version": 1,
+ "source": "xtool-F2-UV/Paper Bag.xs",
+ "sourceSha": "472be7bdab84f2c69ba8825d680abcac06b266555da259ed6bbfa8c8f009c184",
+ "machine": "F2 Ultra UV",
+ "product": "",
+ "fields": [
+  {
+   "label": "Name to be personalised on the paper bag",
+   "type": "text",
+   "canvas": "{panel}1"
+  }
+ ],
+ "mapping": {},
+ "config": {
+  "canvases": {
+   "c6a70251-9aea-462c-9c0c-237593fd13fb": {
+    "elements": {
+     "3a3c4d92-3436-49d8-a60b-c6cf9642d983": {
+      "shrinkBy": 2,
+      "role": "editable",
+      "name": "Name to be personalised on the paper bag"
+     }
+    }
+   }
+  }
+ },
+ "state": {},
+ "savedAt": "2026-12-24T20:08:42+00:00"
+}

@@ -1,0 +1,30 @@
+{
+ "version": 1,
+ "source": "xtool-F2-UV/PU Leather KeyChain.xs",
+ "sourceSha": "b4d9f71a46c01947e5afcdd1a4412233aa954d3199815ef26163bc7270ed6885",
+ "machine": "F2 Ultra UV",
+ "product": "",
+ "fields": [
+  {
+   "label": "Name to be personalized on the product",
+   "type": "text",
+   "canvas": "NORMAL - FRONT"
+  }
+ ],
+ "mapping": {},
+ "config": {
+  "canvases": {
+   "afe02557-7320-4e54-869b-30498160c5ad": {
+    "elements": {
+     "56c49787-9717-4618-9090-fd012074137b": {
+      "shrinkBy": 2,
+      "role": "editable",
+      "name": "Name to be personalized on the product"
+     }
+    }
+   }
+  }
+ },
+ "state": {},
+ "savedAt": "2026-12-24T18:56:51+00:00"
+}

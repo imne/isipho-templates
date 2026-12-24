@@ -11,6 +11,11 @@
    "canvas": "BLACK - front"
   },
   {
+   "label": "Message to be added on the back",
+   "type": "text",
+   "canvas": "BLACK - back"
+  },
+  {
    "label": "Name to be personalized on the product",
    "type": "text",
    "canvas": "NORMAL - FRONT"
@@ -36,9 +41,18 @@
       "name": "Name to be personalized on the product"
      }
     }
+   },
+   "8bfc44fc-416a-4aaf-aa39-ed65821e582a": {
+    "elements": {
+     "7776b631-febc-4e96-8e6b-b4259f0bad3a": {
+      "shrinkBy": 2,
+      "role": "editable",
+      "name": "Message to be added on the back"
+     }
+    }
    }
   }
  },
  "state": {},
- "savedAt": "2026-12-24T18:57:02+00:00"
+ "savedAt": "2026-12-24T18:57:13+00:00"
 }

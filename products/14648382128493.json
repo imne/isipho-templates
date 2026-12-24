@@ -46,7 +46,10 @@
        "canvasTitle": "Black Cufflinks",
        "machine": "F2 Ultra UV",
        "mapping": {
-        "Cufflink Initials": "Cufflink Initials"
+        "Cufflink Initials": [
+         "Initials to engrave on Cufflinks",
+         "Cufflink Initials"
+        ]
        }
       }
      ]
@@ -55,5 +58,5 @@
   }
  ],
  "savedBy": "Senzo Tshabalala",
- "savedAt": "2026-12-24T18:53:37+00:00"
+ "savedAt": "2026-12-24T18:53:44+00:00"
 }

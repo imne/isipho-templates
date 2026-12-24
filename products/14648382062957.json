@@ -69,7 +69,10 @@
       "canvasTitle": "Back",
       "machine": "F2 Ultra UV",
       "mapping": {
-       "message-silver": "Message to add on the back of the Bracelet"
+       "message-silver": [
+        "Bracelet Back Message",
+        "Message to add on the back of the Bracelet"
+       ]
       }
      }
     ]
@@ -118,5 +121,5 @@
   }
  ],
  "savedBy": "Senzo Tshabalala",
- "savedAt": "2026-12-24T19:38:10+00:00"
+ "savedAt": "2026-12-24T19:38:22+00:00"
 }

@@ -9,6 +9,11 @@
    "label": "Initials to engrave on Cufflinks",
    "type": "text",
    "canvas": "Small Cufflinks"
+  },
+  {
+   "label": "Cufflink Initials",
+   "type": "text",
+   "canvas": "Black Cufflinks"
   }
  ],
  "mapping": {},
@@ -22,9 +27,18 @@
       "name": "Initials to engrave on Cufflinks"
      }
     }
+   },
+   "b7bd5076-db0f-417a-822e-8dbb2e9017f3": {
+    "elements": {
+     "3efa28d3-6e57-48d4-9b11-fb128635c05f": {
+      "shrinkBy": 2,
+      "role": "editable",
+      "name": "Cufflink Initials"
+     }
+    }
    }
   }
  },
  "state": {},
- "savedAt": "2026-12-24T18:53:57+00:00"
+ "savedAt": "2026-12-24T18:54:42+00:00"
 }

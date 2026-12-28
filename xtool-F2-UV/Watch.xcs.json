@@ -31,6 +31,11 @@
    "canvas": "Message at the back"
   },
   {
+   "label": "watch back message",
+   "type": "text",
+   "canvas": "Wooden Back"
+  },
+  {
    "label": "Name to be personalised on the watch",
    "type": "text",
    "canvas": "Ladies - Front"
@@ -102,9 +107,18 @@
       "name": "watch back message"
      }
     }
+   },
+   "f63fed9b-b053-4d36-96ce-c4c8b0156695": {
+    "elements": {
+     "0b5da525-6153-4eeb-b296-0ab02b5b89b8": {
+      "shrinkBy": 2,
+      "role": "editable",
+      "name": "watch back message"
+     }
+    }
    }
   }
  },
  "state": {},
- "savedAt": "2026-12-28T09:14:30+00:00"
+ "savedAt": "2026-12-28T09:14:41+00:00"
 }

@@ -8,6 +8,11 @@
   {
    "label": "Name to be personalised on the watch",
    "type": "text",
+   "canvas": "Black Watch Face"
+  },
+  {
+   "label": "Name to be personalised on the watch",
+   "type": "text",
    "canvas": "Watch Box"
   },
   {
@@ -60,9 +65,18 @@
       "name": "Name to be personalised on the watch"
      }
     }
+   },
+   "3d3e51a1-86f3-4b60-9858-d67e87bbbee4": {
+    "elements": {
+     "f21916e9-3614-49fd-8179-559143d92459": {
+      "shrinkBy": 2,
+      "role": "editable",
+      "name": "Name to be personalised on the watch"
+     }
+    }
    }
   }
  },
  "state": {},
- "savedAt": "2026-12-08T09:38:16+00:00"
+ "savedAt": "2026-12-28T09:13:59+00:00"
 }

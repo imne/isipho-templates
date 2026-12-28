@@ -36,6 +36,11 @@
    "canvas": "Wooden Back"
   },
   {
+   "label": "Optional Initals on watch metal part",
+   "type": "text",
+   "canvas": "Metal Initials"
+  },
+  {
    "label": "Name to be personalised on the watch",
    "type": "text",
    "canvas": "Ladies - Front"
@@ -116,9 +121,18 @@
       "name": "watch back message"
      }
     }
+   },
+   "2b28cede-33b5-42ce-bcb0-44779f71bf87": {
+    "elements": {
+     "6e26851e-9e7b-4b91-ab15-302b60d540b3": {
+      "shrinkBy": 2,
+      "role": "editable",
+      "name": "Optional Initals on watch metal part"
+     }
+    }
    }
   }
  },
  "state": {},
- "savedAt": "2026-12-28T09:14:41+00:00"
+ "savedAt": "2026-12-28T09:14:56+00:00"
 }

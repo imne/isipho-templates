@@ -9,7 +9,9 @@
   "Black",
   "Brown"
  ],
- "notLasered": [],
+ "notLasered": [
+  "gift bag photo-s"
+ ],
  "optional": [
   "Message to be added on watch box"
  ],
@@ -150,5 +152,5 @@
   }
  ],
  "savedBy": "Senzo Tshabalala",
- "savedAt": "2026-12-28T09:15:11+00:00"
+ "savedAt": "2026-12-28T09:15:20+00:00"
 }

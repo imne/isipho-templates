@@ -31,6 +31,11 @@
    "canvas": "Message at the back"
   },
   {
+   "label": "Optional Initals on watch metal part",
+   "type": "text",
+   "canvas": "Wooden Initials"
+  },
+  {
    "label": "watch back message",
    "type": "text",
    "canvas": "Wooden Back"
@@ -130,9 +135,18 @@
       "name": "Optional Initals on watch metal part"
      }
     }
+   },
+   "4f87eb38-d29f-474f-a1ae-ccd3cd14a113": {
+    "elements": {
+     "e9ea1703-9fa7-42bb-88bf-a49026adacd4": {
+      "shrinkBy": 2,
+      "role": "editable",
+      "name": "Optional Initals on watch metal part"
+     }
+    }
    }
   }
  },
  "state": {},
- "savedAt": "2026-12-28T09:14:56+00:00"
+ "savedAt": "2026-12-28T09:15:08+00:00"
 }

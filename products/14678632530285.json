@@ -12,7 +12,8 @@
  "notLasered": [
   "gift bag photo-s",
   "Details verified",
-  "Add initials to watch"
+  "Add initials to watch",
+  "Add back message to watch"
  ],
  "optional": [
   "Message to be added on watch box"
@@ -154,5 +155,5 @@
   }
  ],
  "savedBy": "Senzo Tshabalala",
- "savedAt": "2026-12-28T09:15:28+00:00"
+ "savedAt": "2026-12-28T09:15:33+00:00"
 }
